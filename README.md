@@ -196,13 +196,3 @@ dotnet ef migrations add <Name> \
   --startup-project src/TaskManagement.Api \
   --output-dir Persistence/Migrations
 ```
-
-## Что можно улучшить для продакшена
-
-- **Transactional Outbox**: сейчас событие публикуется после коммита в БД. Если процесс упадёт между коммитом и публикацией,
-  событие потеряется. Outbox-таблица и фоновый публикатор дадут гарантированную доставку.
-- Аутентификация и привязка задач к пользователю (`UserId` из токена).
-- Пагинация списка задач.
-- Хранение событий слушателя в БД вместо памяти.
-- Retry-политики для HTTP-канала (`Microsoft.Extensions.Http.Resilience`) и DLQ для consumer'а.
-- Интеграционные тесты на Testcontainers (SQL Server и Kafka).
