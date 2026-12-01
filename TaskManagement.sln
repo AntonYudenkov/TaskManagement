@@ -1,0 +1,94 @@
+
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.8.0.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{405449D7-1AB6-4001-9F5B-304478F10341}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "tests", "tests", "{7CF7B04E-56D3-4D78-814D-D9CFD70D7D4A}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "TaskManagement.Domain", "src\TaskManagement.Domain\TaskManagement.Domain.csproj", "{017F8845-3DE4-4E58-825B-5176A471CF2E}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "TaskManagement.Application", "src\TaskManagement.Application\TaskManagement.Application.csproj", "{0A032D55-7AE2-406F-91B2-3527EE313443}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "TaskManagement.Infrastructure", "src\TaskManagement.Infrastructure\TaskManagement.Infrastructure.csproj", "{93A21412-BAF6-4E74-9339-D55BBF1D263F}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "TaskManagement.Api", "src\TaskManagement.Api\TaskManagement.Api.csproj", "{B8ED65EF-29DE-466D-9245-F43B6690706B}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "TaskManagement.Contracts", "src\TaskManagement.Contracts\TaskManagement.Contracts.csproj", "{0C9E356F-7D6B-4DC0-8C46-4682A4F86625}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "TaskManagement.ServiceDefaults", "src\TaskManagement.ServiceDefaults\TaskManagement.ServiceDefaults.csproj", "{86D64DD1-13D4-489F-88C9-DFCCCCC2F1AB}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "TaskManagement.EventListener", "src\TaskManagement.EventListener\TaskManagement.EventListener.csproj", "{783FFA31-0739-46D3-8DF9-C5EB2901CDDA}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "TaskManagement.EventConsumer", "src\TaskManagement.EventConsumer\TaskManagement.EventConsumer.csproj", "{342B7BD8-A861-4609-9D26-360EA1D15CA0}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "TaskManagement.UnitTests", "tests\TaskManagement.UnitTests\TaskManagement.UnitTests.csproj", "{0374FA8E-2E3A-4B77-9552-436C7C29A898}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Solution Items", "Solution Items", "{5E6B1F0A-7C2D-4B8E-9A31-2F4C6D8E0B12}"
+	ProjectSection(SolutionItems) = preProject
+		.dockerignore = .dockerignore
+		Directory.Build.props = Directory.Build.props
+		Directory.Packages.props = Directory.Packages.props
+		docker-compose.yml = docker-compose.yml
+		README.md = README.md
+	EndProjectSection
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{017F8845-3DE4-4E58-825B-5176A471CF2E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{017F8845-3DE4-4E58-825B-5176A471CF2E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{017F8845-3DE4-4E58-825B-5176A471CF2E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{017F8845-3DE4-4E58-825B-5176A471CF2E}.Release|Any CPU.Build.0 = Release|Any CPU
+		{0A032D55-7AE2-406F-91B2-3527EE313443}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0A032D55-7AE2-406F-91B2-3527EE313443}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0A032D55-7AE2-406F-91B2-3527EE313443}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0A032D55-7AE2-406F-91B2-3527EE313443}.Release|Any CPU.Build.0 = Release|Any CPU
+		{93A21412-BAF6-4E74-9339-D55BBF1D263F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{93A21412-BAF6-4E74-9339-D55BBF1D263F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{93A21412-BAF6-4E74-9339-D55BBF1D263F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{93A21412-BAF6-4E74-9339-D55BBF1D263F}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B8ED65EF-29DE-466D-9245-F43B6690706B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B8ED65EF-29DE-466D-9245-F43B6690706B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B8ED65EF-29DE-466D-9245-F43B6690706B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B8ED65EF-29DE-466D-9245-F43B6690706B}.Release|Any CPU.Build.0 = Release|Any CPU
+		{0C9E356F-7D6B-4DC0-8C46-4682A4F86625}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0C9E356F-7D6B-4DC0-8C46-4682A4F86625}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0C9E356F-7D6B-4DC0-8C46-4682A4F86625}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0C9E356F-7D6B-4DC0-8C46-4682A4F86625}.Release|Any CPU.Build.0 = Release|Any CPU
+		{86D64DD1-13D4-489F-88C9-DFCCCCC2F1AB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{86D64DD1-13D4-489F-88C9-DFCCCCC2F1AB}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{86D64DD1-13D4-489F-88C9-DFCCCCC2F1AB}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{86D64DD1-13D4-489F-88C9-DFCCCCC2F1AB}.Release|Any CPU.Build.0 = Release|Any CPU
+		{783FFA31-0739-46D3-8DF9-C5EB2901CDDA}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{783FFA31-0739-46D3-8DF9-C5EB2901CDDA}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{783FFA31-0739-46D3-8DF9-C5EB2901CDDA}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{783FFA31-0739-46D3-8DF9-C5EB2901CDDA}.Release|Any CPU.Build.0 = Release|Any CPU
+		{342B7BD8-A861-4609-9D26-360EA1D15CA0}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{342B7BD8-A861-4609-9D26-360EA1D15CA0}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{342B7BD8-A861-4609-9D26-360EA1D15CA0}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{342B7BD8-A861-4609-9D26-360EA1D15CA0}.Release|Any CPU.Build.0 = Release|Any CPU
+		{0374FA8E-2E3A-4B77-9552-436C7C29A898}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0374FA8E-2E3A-4B77-9552-436C7C29A898}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0374FA8E-2E3A-4B77-9552-436C7C29A898}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0374FA8E-2E3A-4B77-9552-436C7C29A898}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{017F8845-3DE4-4E58-825B-5176A471CF2E} = {405449D7-1AB6-4001-9F5B-304478F10341}
+		{0A032D55-7AE2-406F-91B2-3527EE313443} = {405449D7-1AB6-4001-9F5B-304478F10341}
+		{93A21412-BAF6-4E74-9339-D55BBF1D263F} = {405449D7-1AB6-4001-9F5B-304478F10341}
+		{B8ED65EF-29DE-466D-9245-F43B6690706B} = {405449D7-1AB6-4001-9F5B-304478F10341}
+		{0C9E356F-7D6B-4DC0-8C46-4682A4F86625} = {405449D7-1AB6-4001-9F5B-304478F10341}
+		{86D64DD1-13D4-489F-88C9-DFCCCCC2F1AB} = {405449D7-1AB6-4001-9F5B-304478F10341}
+		{783FFA31-0739-46D3-8DF9-C5EB2901CDDA} = {405449D7-1AB6-4001-9F5B-304478F10341}
+		{342B7BD8-A861-4609-9D26-360EA1D15CA0} = {405449D7-1AB6-4001-9F5B-304478F10341}
+		{0374FA8E-2E3A-4B77-9552-436C7C29A898} = {7CF7B04E-56D3-4D78-814D-D9CFD70D7D4A}
+	EndGlobalSection
+EndGlobal

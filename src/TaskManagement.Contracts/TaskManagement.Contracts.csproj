@@ -1,0 +1,8 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <RootNamespace>TaskManagement.Contracts</RootNamespace>
+    <Description>Общие контракты событий, которыми обмениваются сервисы.</Description>
+  </PropertyGroup>
+
+</Project>
